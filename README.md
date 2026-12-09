@@ -5,7 +5,7 @@
 ## ⚡ Быстрая установка
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/V2P-Dev/vps-customization/main/vps-setup.sh)
+bash <(curl -sL https://raw.githubusercontent.com/v2p-arc/vps-customization/main/vps-setup.sh)
 ```
 
 > Запускать от **root**. Скрипт задаст интерактивные вопросы перед началом работы.
@@ -74,7 +74,7 @@ ss -ntpl
 ## ⚡ Быстрая установка
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/V2P-Dev/vps-customization/main/warp-setup.sh)
+bash <(curl -sL https://raw.githubusercontent.com/v2p-arc/vps-customization/main/warp-setup.sh)
 ```
 
 > Запускать от **root** на сервере.
